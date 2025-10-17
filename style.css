@@ -1,0 +1,46 @@
+body {
+  /* 新しい背景画像を指定 */
+  background-image: url(AI2581754_TP_V.webp);
+  /* 画像が画面全体を覆うように設定 */
+  background-size: cover;
+  /* スクロールしても背景が動かないように固定 */
+  background-attachment: fixed;
+  /* フォントの種類を指定（ゴシック体） */
+  font-family: "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
+}
+
+h1 {
+  /* 文字の色を白に設定 */
+  color: white;
+  /* 文字に少し影を付けて読みやすくする */
+  text-shadow: 2px 2px 4px #000000;
+  /* 文字を太くする */
+  font-weight: bold;
+  /* 文字サイズを大きくする */
+  font-size: 3em; /* emは現在のフォントサイズの3倍という意味 */
+  /* 文字を中央揃えに */
+  text-align: center;
+  margin-top: 60px; /* 上の余白 */
+}
+
+p {
+  color: white;
+  text-shadow: 1px 1px 2px #000000;
+  text-align: center;
+  /* 行の高さを少し広げて読みやすくする */
+  line-height: 1.8; 
+}
+
+img {
+  /* 画像を中央に配置する */
+  display: block;
+  margin: 40px auto;
+  /* 画像の幅を調整 */
+  width: 250px;
+  /* 画像の周りに白い枠線を付ける */
+  border: 8px solid white;
+  /* 画像の角を丸くする */
+  border-radius: 15px;
+  /* 画像の周りに影を付けて立体感を出す */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
